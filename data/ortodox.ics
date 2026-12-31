@@ -8,430 +8,8 @@ X-WR-TIMEZONE:Europe/Bucharest
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:20261010@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-SUMMARY:Sf. Mc. Evlampie și sora sa\, Evlampia\; Sf. Cuv. Vasian și Teof
- il Mărturisitorul
-DESCRIPTION:Sf. Mc. Evlampie și sora sa\, Evlampia\; Sf. Cuv. Vasian și 
- Teofil Mărturisitorul\nApostolul: Ap. I Corinteni 15\, 58\; 16\, 1-3\nEva
- nghelia: Ev. Luca 5\, 17-26\nhttps://marius205099.github.io/Ortodox/?d=202
- 61010
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Mc. Evlampie și sora sa\, Evlampia\; Sf. Cuv. Vas
- ian și Teofil Mărturisitorul
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261011@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-SUMMARY:† Sf. Ap. Filip\, unul dintre cei 7 diaconi\; Sf. Ier. Teofan M
- ărturisitorul\, episcopul Niceei\; Duminica a 21-a după Rusalii (a Sfin
- ţilor Părinţi de la Sinodul al VII-lea Ecumenic)\; Ap. Galateni 2\, 16-
- 20\; al Sf. Părinţi: Tit 3\, 8-15\; Ev. Luca
-DESCRIPTION:Sf. Ap. Filip\, unul dintre cei 7 diaconi\; Sf. Ier. Teofan M
- ărturisitorul\, episcopul Niceei\; Duminica a 21-a după Rusalii (a Sfin
- ţilor Părinţi de la Sinodul al VII-lea Ecumenic)\; Ap. Galateni 2\, 16-
- 20\; al Sf. Părinţi: Tit 3\, 8-15\; Ev. Luca 8\, 5-15 (Pilda semănător
- ului)\; a Sf. Părinţi: Ioan 17\, 1-13 (Rugăciunea lui Iisus)\; glas 2\,
-  voscr. 8\nApostolul: Ap. Galateni 2\, 16-20\nEvanghelia: Ev. Luca 8\, 5-1
- 5\nhttps://marius205099.github.io/Ortodox/?d=20261011
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Ap. Filip\, unul dintre cei 7 diaconi\; Sf. Ier. T
- eofan Mărturisitorul\, episcopul Niceei\; Duminica a 21-a după Rusalii (
- a Sfinţilor Părinţi de la Sinodul al VII-lea Ecumenic)\; Ap. Galateni 2
- \, 16-20\;
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261012@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-SUMMARY:Sf. Mc. Prov\, Tarah şi Andronic\; Sf. Ier. Cosma\, episcopul Mai
- umei
-DESCRIPTION:Sf. Mc. Prov\, Tarah şi Andronic\; Sf. Ier. Cosma\, episcopul
-  Maiumei\nApostolul: Ap. Filipeni 2\, 12-16\nEvanghelia: Ev. Luca 6\, 24-3
- 0\nhttps://marius205099.github.io/Ortodox/?d=20261012
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Mc. Prov\, Tarah şi Andronic\; Sf. Ier. Cosma\, e
- piscopul Maiumei
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261013@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:† Aducerea moaștelor Sfântului Apostol Andrei la Iași\; Sf. M
- c. Carp\, Papil\, Agatodor\, Agatonica și Florentie
-DESCRIPTION:† Aducerea moaștelor Sfântului Apostol Andrei la Iași\; S
- f. Mc. Carp\, Papil\, Agatodor\, Agatonica și Florentie\nApostolul: Ap. F
- ilipeni 2\, 16-23\nEvanghelia: Ev. Luca 6\, 37-45\nhttps://marius205099.gi
- thub.io/Ortodox/?d=20261013
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: † Aducerea moaștelor Sfântului Apostol Andrei la I
- ași\; Sf. Mc. Carp\, Papil\, Agatodor\, Agatonica și Florentie
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261014@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:† †) Sf. Cuv. Parascheva de la Iași\; Sf. Mc. Nazarie\, Gherv
- asie\, Protasie și Chelsie
-DESCRIPTION:†) Sf. Cuv. Parascheva de la Iași\; Sf. Mc. Nazarie\, Gherv
- asie\, Protasie și Chelsie\nApostolul: Ap. II Corinteni 3\, 17-18\; 4\, 6
- -10\nEvanghelia: Ev. Marcu 8\, 34-38\; 9\, 1\nhttps://marius205099.github.
- io/Ortodox/?d=20261014
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: †) Sf. Cuv. Parascheva de la Iași\; Sf. Mc. Nazarie
- \, Ghervasie\, Protasie și Chelsie
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261015@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:† Sf. Magdalena de la Mălainița\; Sf. Sfinţit Mc. Lucian\, pr
- eotul din Antiohia
-DESCRIPTION:† Sf. Magdalena de la Mălainița\; Sf. Sfinţit Mc. Lucian\
- , preotul din Antiohia\nApostolul: Ap. Filipeni 3\, 1-8\nEvanghelia: Ev. L
- uca 7\, 17-30\nhttps://marius205099.github.io/Ortodox/?d=20261015
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: † Sf. Magdalena de la Mălainița\; Sf. Sfinţit Mc.
-  Lucian\, preotul din Antiohia
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261016@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:Sf. Mc. Longhin Sutașul
-DESCRIPTION:Sf. Mc. Longhin Sutașul\nApostolul: Ap. Filipeni 3\, 8-19\nEv
- anghelia: Ev. Luca 7\, 31-35\nhttps://marius205099.github.io/Ortodox/?d=20
- 261016
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Mc. Longhin Sutașul
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261017@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:Sf. Proroc Oseea\; Sf. Cuv. Mc. Andrei Criteanul
-DESCRIPTION:Sf. Proroc Oseea\; Sf. Cuv. Mc. Andrei Criteanul\nApostolul: A
- p. II Corinteni 1\, 8-11\nEvanghelia: Ev. Luca 5\, 27-32\nhttps://marius20
- 5099.github.io/Ortodox/?d=20261017
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Proroc Oseea\; Sf. Cuv. Mc. Andrei Criteanul
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261018@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261018
-DTEND;VALUE=DATE:20261019
-SUMMARY:† Sf. Ap. şi Evanghelist Luca\; Sf. Mc. Marin cel Bătrân\; Du
- minica a 20-a după Rusalii\; Ap. Galateni 1\, 11-19\; Ev. Luca 7\, 11-16 
- (Învierea fiului văduvei din Nain)\; glas 3\, voscr. 9
-DESCRIPTION:Sf. Ap. şi Evanghelist Luca\; Sf. Mc. Marin cel Bătrân\; Du
- minica a 20-a după Rusalii\; Ap. Galateni 1\, 11-19\; Ev. Luca 7\, 11-16 
- (Învierea fiului văduvei din Nain)\; glas 3\, voscr. 9\nApostolul: Ap. G
- alateni 1\, 11-19\nEvanghelia: Ev. Luca 7\, 11-16\nhttps://marius205099.gi
- thub.io/Ortodox/?d=20261018
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Ap. şi Evanghelist Luca\; Sf. Mc. Marin cel Bătr
- ân\; Duminica a 20-a după Rusalii\; Ap. Galateni 1\, 11-19\; Ev. Luca 7\
- , 11-16 (Învierea fiului văduvei din Nain)\; glas 3\, voscr. 9
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261019@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:Sf. Proroc Ioil\; Sf. Mc. Uar\; Sf. Cleopatra\; Sf. Cuv. Ioan de l
- a Rila
-DESCRIPTION:Sf. Proroc Ioil\; Sf. Mc. Uar\; Sf. Cleopatra\; Sf. Cuv. Ioan 
- de la Rila\nApostolul: Ap. Filipeni 4\, 10-23\nEvanghelia: Ev. Luca 7\, 36
- -50\nhttps://marius205099.github.io/Ortodox/?d=20261019
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Proroc Ioil\; Sf. Mc. Uar\; Sf. Cleopatra\; Sf. Cu
- v. Ioan de la Rila
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261020@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:Sf. Mare Mc. Artemie\; Sf. Cuv. Gherasim din Chefalonia
-DESCRIPTION:Sf. Mare Mc. Artemie\; Sf. Cuv. Gherasim din Chefalonia\nApost
- olul: Ap. Coloseni 1\, 1-11\nEvanghelia: Ev. Luca 8\, 1-3\nhttps://marius2
- 05099.github.io/Ortodox/?d=20261020
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Mare Mc. Artemie\; Sf. Cuv. Gherasim din Chefaloni
- a
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261021@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:†) Sf. Cuv. Mărturisitori: Visarion și Sofronie\; Sf. Mc. Opre
- a\; Sf. Preoți Mărturisitori: Ioan din Galeș și Moise Măcinic din Sib
- iel\; Sf. Cuv. Ilarion cel Mare
-DESCRIPTION:†) Sf. Cuv. Mărturisitori: Visarion și Sofronie\; Sf. Mc. 
- Oprea\; Sf. Preoți Mărturisitori: Ioan din Galeș și Moise Măcinic din
-  Sibiel\; Sf. Cuv. Ilarion cel Mare\nApostolul: Ap. Coloseni 1\, 18-23\nEv
- anghelia: Ev. Luca 8\, 22-25\nhttps://marius205099.github.io/Ortodox/?d=20
- 261021
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: †) Sf. Cuv. Mărturisitori: Visarion și Sofronie\; 
- Sf. Mc. Oprea\; Sf. Preoți Mărturisitori: Ioan din Galeș și Moise Măc
- inic din Sibiel\; Sf. Cuv. Ilarion cel Mare
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261022@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:Sf. Ier. Averchie\, episcopul Ierapolei\, cel întocmai cu Apostol
- ii\; Sf. 7 tineri din Efes
-DESCRIPTION:Sf. Ier. Averchie\, episcopul Ierapolei\, cel întocmai cu Apo
- stolii\; Sf. 7 tineri din Efes\nApostolul: Ap. Coloseni 1\, 24-29\; 2\, 1\
- nEvanghelia: Ev. Luca 9\, 7-11\nhttps://marius205099.github.io/Ortodox/?d=
- 20261022
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Ier. Averchie\, episcopul Ierapolei\, cel întocma
- i cu Apostolii\; Sf. 7 tineri din Efes
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261023@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:Sf. Ap. Iacob\, rudenia Domnului\, întâiul episcop al Ierusalimu
- lui\; †) Sf. Preot Mucenic Constantin Sârbu\; Sf. Cuv. Macarie Romanul
-DESCRIPTION:Sf. Ap. Iacob\, rudenia Domnului\, întâiul episcop al Ierusa
- limului\; †) Sf. Preot Mucenic Constantin Sârbu\; Sf. Cuv. Macarie Roma
- nul\nApostolul: Ap. Coloseni 2\, 1-7\nEvanghelia: Ev. Luca 9\, 12-18\nhttp
- s://marius205099.github.io/Ortodox/?d=20261023
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Ap. Iacob\, rudenia Domnului\, întâiul episcop a
- l Ierusalimului\; †) Sf. Preot Mucenic Constantin Sârbu\; Sf. Cuv. Maca
- rie Romanul
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261024@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:Sf. Mare Mucenic Areta\; Sf. Mc. Marcu\, Sotirih și Valentin
-DESCRIPTION:Sf. Mare Mucenic Areta\; Sf. Mc. Marcu\, Sotirih și Valentin\
- nApostolul: Ap. II Corinteni 3\, 12-18\nEvanghelia: Ev. Luca 6\, 1-10\nhtt
- ps://marius205099.github.io/Ortodox/?d=20261024
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Mare Mucenic Areta\; Sf. Mc. Marcu\, Sotirih și V
- alentin
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261025@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:† Sf. Mc. Marcian şi Martirie\; Sf. Tavita\; Duminica a 23-a du
- pă Rusalii\; Ap. Efeseni 2\, 4-10\; Ev. Luca 8\, 26-39 (Vindecarea demoni
- zatului din ţinutul Gherghesenilor)\; glas 4\, voscr. 10
-DESCRIPTION:Sf. Mc. Marcian şi Martirie\; Sf. Tavita\; Duminica a 23-a du
- pă Rusalii\; Ap. Efeseni 2\, 4-10\; Ev. Luca 8\, 26-39 (Vindecarea demoni
- zatului din ţinutul Gherghesenilor)\; glas 4\, voscr. 10\nApostolul: Ap. 
- Efeseni 2\, 4-10\nEvanghelia: Ev. Luca 8\, 26-39\nhttps://marius205099.git
- hub.io/Ortodox/?d=20261025
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Mc. Marcian şi Martirie\; Sf. Tavita\; Duminica a
-  23-a după Rusalii\; Ap. Efeseni 2\, 4-10\; Ev. Luca 8\, 26-39 (Vindecare
- a demonizatului din ţinutul Gherghesenilor)\; glas 4\, voscr. 10
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261026@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:† †) Sf. Mare Mc. Dimitrie\, Izvorâtorul de Mir
-DESCRIPTION:†) Sf. Mare Mc. Dimitrie\, Izvorâtorul de Mir\nApostolul: A
- p. II Timotei 2\, 1-10\nEvanghelia: Ev. Ioan 15\, 17-27\; 16\, 1-2\nhttps:
- //marius205099.github.io/Ortodox/?d=20261026
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: †) Sf. Mare Mc. Dimitrie\, Izvorâtorul de Mir
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261027@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:† †) Sf. Cuv. Dimitrie cel Nou\, Ocrotitorul Bucureștilor (al
- e cărui moaște se află în Catedrala Patriarhală)\; Sf. Mc. Nestor
-DESCRIPTION:†) Sf. Cuv. Dimitrie cel Nou\, Ocrotitorul Bucureștilor (al
- e cărui moaște se află în Catedrala Patriarhală)\; Sf. Mc. Nestor\nAp
- ostolul: Ap. Efeseni 4\, 7-13\nEvanghelia: Ev. Matei 11\, 27-30\nhttps://m
- arius205099.github.io/Ortodox/?d=20261027
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: †) Sf. Cuv. Dimitrie cel Nou\, Ocrotitorul Bucureșt
- ilor (ale cărui moaște se află în Catedrala Patriarhală)\; Sf. Mc. Ne
- stor
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261028@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:† Sf. Ier. Iachint\, mitropolitul Țării Românești\; †) Sf.
-  Cuv. Teofana Basarab\; Sf. Mc. Terentie\, soția sa\, Neonila și cei 7 f
- ii\; Sf. Cuv. Ștefan Savaitul\; Sf. Ier. Firmilian\, episcopul Cezareei C
- apadociei
-DESCRIPTION:† Sf. Ier. Iachint\, mitropolitul Țării Românești\; †)
-  Sf. Cuv. Teofana Basarab\; Sf. Mc. Terentie\, soția sa\, Neonila și cei
-  7 fii\; Sf. Cuv. Ștefan Savaitul\; Sf. Ier. Firmilian\, episcopul Cezare
- ei Capadociei\nApostolul: Ap. Coloseni 3\, 17-20\; 4\, 1-2\nEvanghelia: Ev
- . Luca 9\, 44-50\nhttps://marius205099.github.io/Ortodox/?d=20261028
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: † Sf. Ier. Iachint\, mitropolitul Țării Româneșt
- i\; †) Sf. Cuv. Teofana Basarab\; Sf. Mc. Terentie\, soția sa\, Neonila
-  și cei 7 fii\; Sf. Cuv. Ștefan Savaitul\; Sf. Ier. Firmilian\, episcopu
- l Cezareei Capado
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261029@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:Sf. Cuv. Mc. Anastasia Romana\; Sf. Cuv. Avramie și Maria\, nepoa
- ta sa
-DESCRIPTION:Sf. Cuv. Mc. Anastasia Romana\; Sf. Cuv. Avramie și Maria\, n
- epoata sa\nApostolul: Ap. Coloseni 4\, 2-9\nEvanghelia: Ev. Luca 9\, 49-56
- \nhttps://marius205099.github.io/Ortodox/?d=20261029
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Cuv. Mc. Anastasia Romana\; Sf. Cuv. Avramie și M
- aria\, nepoata sa
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261030@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:Sf. Sfințit Mc. Zenovie\, episcopul Ciliciei\, și sora sa\, Zeno
- via\; Sf. Ap. Cleopa
-DESCRIPTION:Sf. Sfințit Mc. Zenovie\, episcopul Ciliciei\, și sora sa\, 
- Zenovia\; Sf. Ap. Cleopa\nApostolul: Ap. Coloseni 4\, 10-18\nEvanghelia: E
- v. Luca 10\, 1-15\nhttps://marius205099.github.io/Ortodox/?d=20261030
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Sfințit Mc. Zenovie\, episcopul Ciliciei\, și so
- ra sa\, Zenovia\; Sf. Ap. Cleopa
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:20261031@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Sf. Ap. Apelie\, Stahie\, Amplie\, Urban\, Aristobul și Narcis\; 
- Sf. Mc. Epimah
-DESCRIPTION:Sf. Ap. Apelie\, Stahie\, Amplie\, Urban\, Aristobul și Narci
- s\; Sf. Mc. Epimah\nApostolul: Ap. II Corinteni 5\, 1-10\nEvanghelia: Ev. 
- Luca 7\, 1-10\nhttps://marius205099.github.io/Ortodox/?d=20261031
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Mâine: Sf. Ap. Apelie\, Stahie\, Amplie\, Urban\, Aristobul 
- și Narcis\; Sf. Mc. Epimah
-TRIGGER:-PT4H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:20261101@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:† Sf. doctori fără de arginţi Cosma şi Damian\, cei din Asia
@@ -455,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261102@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Sf. Mc. Achindin\, Pigasie\, Aftonie\, Elpidifor și Anempodist
@@ -472,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261103@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Sf. Sfințiți Mc. Achepsima\, Iosif și Aitala\; Așezarea moașt
@@ -491,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261104@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Sf. Cuv. Ioanichie cel Mare\; Sf. Mc. Nicandru și Ermeu\; Sf. Cuv
@@ -510,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261105@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Sf. Mc. Galaction și Epistimia
@@ -526,7 +104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261106@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Sf. Ier. Pavel Mărturisitorul\, arhiepiscopul Constantinopolului\
@@ -545,7 +123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261107@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Sfinții 33 de Mucenici din Melitina\; Sf. Cuv. Lazăr din Muntele
@@ -564,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261108@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:† †) Soborul Sf. Arhangheli Mihail şi Gavriil şi al tuturor 
@@ -589,7 +167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261109@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:†) Sf. Ier. Nectarie de la Eghina\; Sf. Mc. Claudiu\, Castor\, S
@@ -609,7 +187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261110@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Sf. Ap. Olimp\, Rodion\, Sosipatru\, Erast\, Terțiu și Cvart\; 
@@ -628,7 +206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261111@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:† Sf. Mare Mc. Mina\; Sf. Mc. Victor\, Vichentie și Ștefanida\
@@ -647,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261112@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:†) Sf. Martiri și Mărturisitori Năsăudeni: Atanasie Todoran 
@@ -672,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261113@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:† ) Sf. Ier. Ioan Gură de Aur\, arhiepiscopul Constantinopolulu
@@ -691,7 +269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261114@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:†) Sf. Ap. Filip\, unul dintre cei 12 Apostoli\; Sf. Ier. Grigor
@@ -713,7 +291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261115@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:† †) Sf. Cuv. Paisie de la Neamţ\; Sf. Mc. şi Mărturisitori
@@ -738,7 +316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261116@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Sf. Ap. și Evanghelist Matei
@@ -754,7 +332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261117@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Sf. Ier. Grigorie Taumaturgul\, episcopul Neocezareei\, și Ghenad
@@ -774,7 +352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261118@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:†) Sfântul Cuvios Nectarie Protopsaltul de la Prodromu\; Sf. Mc
@@ -793,7 +371,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261119@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Sf. Proroc Avdie\; Sf. Mc. Varlaam
@@ -809,7 +387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261120@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Înainte-prăznuirea Intrării în biserică a Maicii Domnului \; 
@@ -831,7 +409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261121@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:† (†) Intrarea în biserică a Maicii Domnului (Dezlegare la p
@@ -849,7 +427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261122@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:† Sf. Ap. Filimon\, Arhip\, Onisim şi Apfia\; Sf. Mc. Cecilia (
@@ -873,7 +451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261123@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:†) Sf. Cuv. Antonie de la Iezerul Vâlcii \; Sf. Ier. Amfilohie\
@@ -894,7 +472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261124@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Sf. Sfințiți Mc. Clement\, episcopul Romei\, și Petru\, episcop
@@ -912,7 +490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261125@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Odovania praznicului Intrării în biserică a Maicii Domnului \; 
@@ -932,7 +510,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261126@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Sf. Cuv. Alipie Stâlpnicul\, Nicon și Stelian Paflagonul
@@ -949,7 +527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261127@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Sf. Mare Mc. Iacob Persul\; Sf. Cuv. Natanael și Pinufrie
@@ -966,7 +544,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261128@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:†) Sf. Cuv. Mărturisitor Arsenie de la Prislop \; Sf. Cuv. Mc. 
@@ -985,7 +563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261129@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:† Sf. Mc. Paramon și Filumen\; Sf. Cuv. Pitirun (Dezlegare la p
@@ -1010,7 +588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261130@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:† †) Sf. Ap. Andrei cel întâi chemat\, Ocrotitorul României
@@ -1032,7 +610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261201@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:† Sf. Anastasia\, mama Sf. Ier. Andrei Șaguna\; Sf. Proroc Naum
@@ -1052,7 +630,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261202@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:†) Sf. Cuv. Paisie și Cleopa de la Sihăstria\; Sf. Proroc Avac
@@ -1074,7 +652,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261203@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:†) Sf. Cuv. Gheorghe de la Cernica și Căldărușani\; Sf. Pror
@@ -1093,7 +671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261204@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:† Sf. Mare Mc. Varvara\; Sf. Cuv. Ioan Damaschin
@@ -1109,7 +687,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261205@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:†) Sf. Cuv. Sava cel Sfințit (Dezlegare la peşte)
@@ -1125,7 +703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261206@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:† †) Sf. Ier. Nicolae\, arhiepiscopul Mirelor Lichiei\, făcă
@@ -1150,7 +728,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261207@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:† †) Sf. Mc. Filofteia de la Curtea de Argeş\; Sf. Ier. Ambro
@@ -1169,7 +747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261208@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Sf. Cuv. Patapie\; Sf. Ap. Cezar\, Tihic și Onisifor
@@ -1185,7 +763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Zămislirea Sfintei Fecioare Maria de către Sf. Ana\; Sf. Proroci
@@ -1204,7 +782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Sf. Mc. Mina\, Ermoghen și Evgraf
@@ -1220,7 +798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Sf. Cuv. Daniil Stâlpnicul și Luca cel Nou
@@ -1236,7 +814,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:†) Sf. Ier. Spiridon\, episcopul Trimitundei\, făcătorul de mi
@@ -1255,7 +833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261213@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:† †) Sf. Ier. Dosoftei\, mitropolitul Moldovei\; † Sf. Mari 
@@ -1281,7 +859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261214@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Sf. Mc. Tirs\, Calinic\, Filimon şi Apolonie
@@ -1297,7 +875,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Sf. Sfințit Mc. Elefterie\, episcopul Iliriei\; Sf. Mc. Antia și
@@ -1316,7 +894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Sf. Proroc Agheu\; Sf. Împărăteasă Teofana
@@ -1332,7 +910,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Sf. Proroc Daniel și Sfinții trei tineri: Anania\, Azaria și Mi
@@ -1350,7 +928,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261218@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:†) Sf. Cuv. Daniil Sihastrul\; Sf. Mc. Sebastian și Zoe\; Sf. I
@@ -1369,7 +947,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:† Sf. Cuv. Muceniță Evloghia de la Samurcășești\; Sf. Mc. B
@@ -1390,7 +968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:† Înainte-prăznuirea Naşterii Domnului\; Sf. Sfinţit Mc. Ign
@@ -1416,7 +994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Sf. Mc. Iuliana din Nicomidia\; Sf. Mc. Temistocle
@@ -1432,7 +1010,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:†) Sf. Ier. Petru Movilă\, mitropolitul Kievului\; Sf. Mare Mc.
@@ -1450,7 +1028,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:† Sf. Cuv. Antonina de la Tismana\; Sfinţii 10 Mucenici din Cre
@@ -1469,7 +1047,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261224@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Sf. Cuv. Mc. Eugenia (Ajunul Crăciunului)
@@ -1485,7 +1063,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:† (†) Nașterea Domnului (Crăciunul. Harți)
@@ -1501,7 +1079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:† †) Soborul Maicii Domnului\; †) Sf. Cuv. Nicodim cel Sfin
@@ -1520,7 +1098,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:† † Sf. Ap.\, întâiul Mc. şi Arhidiacon Ştefan\; Sf. Cuv. 
@@ -1546,7 +1124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261228@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Sfinţii 20.000 de Mucenici din Nicomidia
@@ -1562,7 +1140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261229@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Sfinții 14.000 de prunci uciși din porunca lui Irod\; Sf. Cuv. M
@@ -1580,7 +1158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Sf. Mc. Anisia fecioara (Harți)
@@ -1596,7 +1174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231@marius205099.github.io-ortodox
-DTSTAMP:20261209T201111Z
+DTSTAMP:20261231T140123Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Odovania praznicului Nașterii Domnului\; † Sf. Mc. Hermes\; Sf.
